@@ -1,0 +1,14 @@
+# push into the git 
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/Priyanshu-techp/Cybersecurity-suspicious-web-threat-interaction.git
+git push -u origin main
+
+# update push file 
+
+git add .                    
+git commit -m "requirements.txt .gitignore and satisfaction_prediction.py"   
+git push origin main          
+
