@@ -9,6 +9,6 @@ git push -u origin main
 # update push file 
 
 git add .                    
-git commit -m "requirements.txt .gitignore and satisfaction_prediction.py"   
+git commit -m "requirements.txt README.md .gitignore and Customer satisfaction report.pptx"   
 git push origin main          
 
